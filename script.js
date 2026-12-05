@@ -20,7 +20,38 @@ if (yearEl) {
   yearEl.textContent = new Date().getFullYear();
 }
 
-// 1. Document Preview Modal
+// Helper: Copy text to clipboard
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const tempInput = document.createElement('textarea');
+    tempInput.value = text;
+    document.body.appendChild(tempInput);
+    tempInput.select();
+    document.execCommand('copy');
+    document.body.removeChild(tempInput);
+  }
+}
+
+// 1. Copy Motivation Letter Button
+const copyMotivBtn = document.getElementById('copyMotivBtn');
+const motivLetterContent = document.getElementById('motivLetterContent');
+
+if (copyMotivBtn && motivLetterContent) {
+  copyMotivBtn.addEventListener('click', async () => {
+    await copyText(motivLetterContent.innerText.trim());
+    const original = copyMotivBtn.textContent;
+    copyMotivBtn.textContent = 'Copied to Clipboard ✓';
+    copyMotivBtn.classList.add('copied');
+    setTimeout(() => {
+      copyMotivBtn.textContent = original;
+      copyMotivBtn.classList.remove('copied');
+    }, 1800);
+  });
+}
+
+// 2. Document Preview Modal
 const docModal = document.getElementById('docModal');
 const docModalDialog = document.getElementById('docModalDialog');
 const docModalTitle = document.getElementById('docModalTitle');
@@ -61,7 +92,7 @@ if (docModal) {
   });
 }
 
-// 2. Kriyamandiri Tiered Launchpad Modal (Free Catalogue + PRO POS Demo)
+// 3. Kriyamandiri Tiered Demo Launchpad Modal
 const demoModal = document.getElementById('demoModal');
 const openDemoModalBtn = document.getElementById('openDemoModal');
 const heroDemoCard = document.getElementById('heroDemoCard');
@@ -104,18 +135,7 @@ if (demoModal) {
     btn.addEventListener('click', async () => {
       const target = document.getElementById(btn.dataset.copy);
       if (!target) return;
-      const text = target.textContent.trim();
-
-      try {
-        await navigator.clipboard.writeText(text);
-      } catch {
-        const tempInput = document.createElement('input');
-        tempInput.value = text;
-        document.body.appendChild(tempInput);
-        tempInput.select();
-        document.execCommand('copy');
-        document.body.removeChild(tempInput);
-      }
+      await copyText(target.textContent.trim());
 
       const original = btn.textContent;
       btn.textContent = 'Copied!';
