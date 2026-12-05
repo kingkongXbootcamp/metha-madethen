@@ -61,9 +61,9 @@ if (docModal) {
   });
 }
 
-// 2. Kriyamandiri PRO (POS) Demo Credentials Modal
+// 2. Kriyamandiri Tiered Launchpad Modal (Free Catalogue + PRO POS Demo)
 const demoModal = document.getElementById('demoModal');
-const openProDemoModalBtn = document.getElementById('openProDemoModal');
+const openDemoModalBtn = document.getElementById('openDemoModal');
 const heroDemoCard = document.getElementById('heroDemoCard');
 
 function openDemoModal() {
@@ -78,8 +78,11 @@ function closeDemoModal() {
   demoModal.setAttribute('aria-hidden', 'true');
 }
 
-if (openProDemoModalBtn) {
-  openProDemoModalBtn.addEventListener('click', openDemoModal);
+if (openDemoModalBtn) {
+  openDemoModalBtn.addEventListener('click', (e) => {
+    e.preventDefault();
+    openDemoModal();
+  });
 }
 
 if (heroDemoCard) {
