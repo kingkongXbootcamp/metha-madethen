@@ -1051,4 +1051,553 @@ a {
     500 11px 'DM Mono',
     monospace;
   letter-spacing: 0.08em;
+  color: #3478b9;
+  margin-bottom: 6px;
+}
+
+.doc-meta h3 {
+  font:
+    700 16px/1.35 Manrope,
+    sans-serif;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.doc-meta p {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--muted);
+  margin: 0 0 18px;
+  flex: 1;
+}
+
+.doc-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.doc-btn {
+  flex: 1;
+  text-align: center;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font:
+    600 12.5px 'DM Sans',
+    sans-serif;
+  cursor: pointer;
+  transition: 0.18s;
+}
+
+.doc-btn-preview {
+  background: #101827;
+  color: #fff;
+  border: 1px solid #101827;
+}
+
+.doc-btn-preview:hover {
+  background: #243552;
+}
+
+.doc-btn-open {
+  background: #f5f8fc;
+  color: #2864a8;
+  border: 1px solid #cfe0f2;
+}
+
+.doc-btn-open:hover {
+  background: #e7f1fc;
+}
+
+/* Landscape Featured Card */
+.doc-card-landscape {
+  display: grid;
+  grid-template-columns: minmax(280px, 430px) 1fr;
+  align-items: stretch;
+}
+
+.doc-card-landscape .doc-sheet {
+  border-bottom: 0;
+  border-right: 1px solid var(--line);
+}
+
+.doc-meta-landscape {
+  padding: 30px 34px;
+  justify-content: center;
+}
+
+.doc-meta-landscape h3 {
+  font-size: 20px;
+}
+
+.doc-meta-landscape p {
+  font-size: 14.5px;
+  max-width: 560px;
+  flex: 0;
+}
+
+.doc-meta-landscape .doc-actions {
+  max-width: 360px;
+  margin-top: 8px;
+}
+
+/* Preview & Demo Launchpad Modals */
+.doc-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.doc-modal.open {
+  display: flex;
+}
+
+.doc-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 19, 32, 0.78);
+  backdrop-filter: blur(3px);
+}
+
+.doc-modal-dialog {
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  border-radius: 12px;
+  width: min(720px, 100%);
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 30px 90px #0006;
+}
+
+.doc-modal-dialog.is-landscape {
+  width: min(960px, 100%);
+}
+
+.doc-modal-header {
+  padding: 15px 20px;
+  background: #101827;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.doc-modal-header strong {
+  font:
+    700 14.5px Manrope,
+    sans-serif;
+}
+
+.doc-modal-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.doc-modal-controls a {
+  font:
+    500 12.5px 'DM Mono',
+    monospace;
+  color: #8ec8ff;
+}
+
+.doc-modal-close {
+  background: none;
+  border: 1px solid #ffffff33;
+  color: #fff;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.doc-modal-body {
+  background: #e9f0f7;
+  height: 78vh;
+  display: grid;
+  place-items: center;
+}
+
+.doc-modal-body iframe,
+.doc-modal-body img {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: contain;
+  background: #fff;
+}
+
+/* Tiered Demo Launchpad Modal */
+.demo-dialog {
+  width: min(520px, 100%);
+}
+
+.demo-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  overflow-y: auto;
+}
+
+.tier-box {
+  padding: 16px 18px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+}
+
+.tier-free {
+  background: #f8fbff;
+}
+
+.tier-pro {
+  background: #faf7ff;
+  border-color: #ddd6fe;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.tier-badge {
+  display: inline-block;
+  width: fit-content;
+  font:
+    600 10.5px 'DM Mono',
+    monospace;
+  letter-spacing: 0.08em;
+  color: #2864a8;
+  background: #e6f1fc;
+  padding: 4px 9px;
+  border-radius: 4px;
+}
+
+.tier-badge-pro {
+  color: #6d28d9;
+  background: #ede9fe;
+}
+
+.tier-box h4 {
+  font:
+    700 16px Manrope,
+    sans-serif;
+  margin: 7px 0 5px;
+  color: var(--ink);
+}
+
+.tier-box p {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #526174;
+  margin: 0;
+}
+
+.cred-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 14px;
+  background: #fff;
+  border: 1px solid #e5deff;
+  border-radius: 7px;
+}
+
+.cred-label {
+  display: block;
+  font:
+    500 10.5px 'DM Mono',
+    monospace;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 3px;
+}
+
+.cred-row code {
+  font:
+    600 14.5px 'DM Mono',
+    monospace;
+  color: #101827;
+}
+
+.copy-btn {
+  padding: 7px 14px;
+  border-radius: 6px;
+  border: 1px solid #ddd6fe;
+  background: #f5f3ff;
+  color: #6d28d9;
+  font:
+    600 12.5px 'DM Sans',
+    sans-serif;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.copy-btn:hover {
+  background: #ede9fe;
+}
+
+.copy-btn.copied {
+  background: #218c69;
+  border-color: #218c69;
+  color: #fff;
+}
+
+.demo-launch-btn {
+  justify-content: center;
+  width: 100%;
+  margin-top: 2px;
+}
+
+.contact-section {
+  background: #101827;
+  color: #fff;
+  text-align: center;
+  padding-top: 95px;
+  padding-bottom: 90px;
+}
+
+.contact-section h2 {
+  font-size: clamp(34px, 5vw, 52px);
+}
+
+.contact-section > p:not(.eyebrow) {
+  color: #c2d0df;
+  font-size: 15.5px;
+  line-height: 1.8;
+  max-width: 520px;
+  margin: 20px auto 30px;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.contact-links a {
+  padding: 12px 20px;
+  border: 1px solid #536a83;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.contact-links a:hover {
+  background: #ffffff12;
+}
+
+.replace-note {
+  display: block;
+  color: #8598ad;
+  font-size: 12px;
+  margin-top: 30px;
+}
+
+/* Footer dengan Logo Kingkong Bootcamp Tech */
+.footer {
+  background: #0b1320;
+  color: #94a6ba;
+  padding: 28px max(8vw, 24px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-top: 1px solid #ffffff14;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-logo {
+  height: 38px;
+  width: auto;
+  max-width: 140px;
+  border-radius: 8px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+.footer-brand-text strong {
+  display: block;
+  font:
+    800 12.5px Manrope,
+    sans-serif;
+  letter-spacing: 0.1em;
+  color: #e2ecf7;
+  margin-bottom: 3px;
+}
+
+.footer-brand-text span {
+  display: block;
+  font:
+    400 12.5px 'DM Sans',
+    sans-serif;
+  color: #8ea1b5;
+}
+
+.footer-meta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  font:
+    12px 'DM Mono',
+    monospace;
+}
+
+.footer-meta a {
+  color: #8ec8ff;
+  font-weight: 500;
+}
+
+.footer-meta a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    height: 68px;
+  }
+  .menu-toggle {
+    display: block;
+  }
+  .nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: #101827;
+    padding: 18px 24px 24px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    border-top: 1px solid #ffffff1c;
+    font-size: 15px;
+  }
+  .nav.open {
+    display: flex;
+  }
+  .nav .nav-cta {
+    text-align: center;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+  .hero-card {
+    justify-self: start;
+    max-width: 100%;
+    width: 100%;
+  }
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .project-panel {
+    grid-template-columns: 1fr;
+  }
+  .project-visual {
+    min-height: 360px;
+  }
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .documents-grid-portrait {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .doc-card-landscape {
+    grid-template-columns: 1fr;
+  }
+  .doc-card-landscape .doc-sheet {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 620px) {
+  .section {
+    padding: 72px 23px;
+  }
+  .hero {
+    min-height: auto;
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+  .hero h1 {
+    font-size: 42px;
+  }
+  .hero-lead {
+    font-size: 15.5px;
+  }
+  .hero-meta {
+    margin-top: 32px;
+  }
+  .timeline-item {
+    grid-template-columns: 98px 16px 1fr;
+    gap: 12px;
+    min-height: 135px;
+  }
+  .timeline-date {
+    font-size: 11px;
+  }
+  .timeline-content h3 {
+    font-size: 16.5px;
+  }
+  .timeline-content p {
+    font-size: 14px;
+  }
+  .project-visual {
+    padding: 22px 16px;
+    min-height: 310px;
+  }
+  .project-info {
+    padding: 28px 22px;
+  }
+  .project-info h3 {
+    font-size: 24px;
+  }
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .skill-card {
+    padding: 20px 18px;
+    min-height: auto;
+  }
+  .goal-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .fellowship-box {
+    padding: 36px 24px;
+  }
+  .documents-grid-portrait {
+    grid-template-columns: 1fr;
+  }
+  .doc-meta-landscape {
+    padding: 22px;
+  }
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .section-heading h2 {
+    font-size: 34px;
+  }
 }
