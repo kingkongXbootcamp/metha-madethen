@@ -6,7 +6,7 @@
   --blue: #5aa5ff;
   --cyan: #91d7f4;
   --ink: #172033;
-  --muted: #64748b;
+  --muted: #526174;
   --paper: #f5f8fc;
   --line: #dce5ef;
   --white: #fff;
@@ -19,11 +19,14 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
+  font-size: 16px;
 }
 
 body {
   margin: 0;
   font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
   color: var(--ink);
   background: #fff;
 }
@@ -49,17 +52,17 @@ a {
 
 .brand {
   font:
-    800 13px Manrope,
+    800 14px Manrope,
     sans-serif;
-  letter-spacing: 0.13em;
+  letter-spacing: 0.12em;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
 }
 
 .brand-mark {
-  width: 32px;
-  height: 32px;
+  width: 34px;
+  height: 34px;
   border-radius: 8px;
   object-fit: contain;
   display: block;
@@ -69,8 +72,9 @@ a {
 .nav {
   display: flex;
   align-items: center;
-  gap: 27px;
-  font-size: 12px;
+  gap: 28px;
+  font-size: 14px;
+  font-weight: 500;
   color: #cbd5e1;
 }
 
@@ -79,7 +83,7 @@ a {
 }
 
 .nav .nav-cta {
-  padding: 10px 16px;
+  padding: 10px 18px;
   border: 1px solid #6485aa;
   border-radius: 6px;
   color: #fff;
@@ -90,7 +94,7 @@ a {
   background: none;
   border: 0;
   color: #fff;
-  font-size: 22px;
+  font-size: 24px;
   cursor: pointer;
 }
 
@@ -99,7 +103,7 @@ a {
 }
 
 .hero {
-  min-height: 590px;
+  min-height: 600px;
   background: radial-gradient(circle at 80% 30%, #1c3b5d 0, transparent 30%), linear-gradient(120deg, #101827, #14263b);
   color: #fff;
   display: grid;
@@ -120,17 +124,17 @@ a {
 
 .eyebrow {
   font:
-    500 10px 'DM Mono',
+    500 12px 'DM Mono',
     monospace;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.15em;
   color: #8ec8ff;
   margin: 0 0 20px;
 }
 
 .pulse {
   display: inline-block;
-  width: 7px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
   background: #65d6a3;
   margin-right: 9px;
@@ -151,16 +155,16 @@ a {
 }
 
 .hero-lead {
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.8;
   color: #c2d0df;
-  max-width: 610px;
+  max-width: 620px;
 }
 
 .hero-actions {
   display: flex;
-  gap: 12px;
-  margin-top: 32px;
+  gap: 14px;
+  margin-top: 34px;
   flex-wrap: wrap;
 }
 
@@ -168,11 +172,11 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 14px;
-  padding: 14px 18px;
+  padding: 14px 20px;
   border-radius: 6px;
   border: 0;
   font-family: 'DM Sans', sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   cursor: pointer;
   transition: 0.2s;
@@ -203,14 +207,14 @@ a {
   gap: 12px;
   align-items: center;
   margin-top: 48px;
-  color: #8fa4b9;
-  font-size: 10px;
+  color: #9bb0c4;
+  font-size: 12px;
   flex-wrap: wrap;
 }
 
 .hero-meta i {
-  width: 3px;
-  height: 3px;
+  width: 4px;
+  height: 4px;
   border-radius: 50%;
   background: #5aa5ff;
 }
@@ -219,8 +223,8 @@ a {
   background: linear-gradient(145deg, #1e334b, #142438);
   border: 1px solid #6b91b333;
   border-radius: 13px;
-  padding: 28px;
-  max-width: 370px;
+  padding: 30px;
+  max-width: 380px;
   justify-self: end;
   box-shadow: 0 25px 80px #0004;
   cursor: pointer;
@@ -245,7 +249,7 @@ a {
 .mini-label,
 .card-bottom span {
   font:
-    10px 'DM Mono',
+    11px 'DM Mono',
     monospace;
   letter-spacing: 0.1em;
   color: #8fa9c1;
@@ -253,7 +257,7 @@ a {
 
 .status-dot {
   font:
-    9px 'DM Mono',
+    10px 'DM Mono',
     monospace;
   color: #7de0b2;
 }
@@ -261,24 +265,24 @@ a {
 .code-icon {
   font: 800 46px Manrope;
   color: #6bb5ff;
-  margin: 37px 0 18px;
+  margin: 34px 0 18px;
 }
 
 .hero-card h2 {
-  font: 700 27px/1.2 Manrope;
+  font: 700 28px/1.2 Manrope;
   margin: 0 0 13px;
 }
 
 .hero-card p {
   color: #aebfd0;
-  font-size: 13px;
-  line-height: 1.7;
+  font-size: 14.5px;
+  line-height: 1.75;
 }
 
 .card-line {
   height: 1px;
   background: #ffffff20;
-  margin: 28px 0 18px;
+  margin: 26px 0 18px;
 }
 
 .card-bottom {
@@ -287,7 +291,7 @@ a {
 }
 
 .card-bottom strong {
-  font: 700 13px Manrope;
+  font: 700 14px Manrope;
   color: #8dc6ff;
   letter-spacing: 0.04em;
 }
@@ -318,7 +322,7 @@ a {
 }
 
 .section-heading {
-  max-width: 720px;
+  max-width: 740px;
   margin-bottom: 48px;
 }
 
@@ -329,7 +333,7 @@ a {
 .section-heading h2,
 .contact-section h2 {
   font:
-    800 clamp(32px, 4vw, 46px)/1.15 Manrope,
+    800 clamp(34px, 4vw, 48px)/1.15 Manrope,
     sans-serif;
   letter-spacing: -0.045em;
   margin: 0;
@@ -342,17 +346,17 @@ a {
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 1.15fr;
-  gap: 9%;
-  max-width: 1100px;
+  gap: 8%;
+  max-width: 1120px;
 }
 
 .large-copy {
   font:
-    600 25px/1.45 Manrope,
+    600 26px/1.45 Manrope,
     sans-serif;
   letter-spacing: -0.025em;
   margin: 0;
-  max-width: 430px;
+  max-width: 440px;
 }
 
 .large-copy strong {
@@ -362,7 +366,7 @@ a {
 .profile-meta {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 9px;
   margin-top: 24px;
   padding-top: 18px;
   border-top: 1px solid var(--line);
@@ -370,20 +374,20 @@ a {
 
 .profile-meta span {
   font:
-    500 11px 'DM Mono',
+    500 12.5px 'DM Mono',
     monospace;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   color: #3478b9;
 }
 
 .body-copy {
-  color: #526174;
-  font-size: 14px;
-  line-height: 1.9;
+  color: #475569;
+  font-size: 15.5px;
+  line-height: 1.85;
 }
 
 .body-copy p {
-  margin: 0 0 17px;
+  margin: 0 0 18px;
 }
 
 .journey-section {
@@ -392,8 +396,8 @@ a {
 }
 
 .section-intro {
-  font-size: 14px;
-  color: #718096;
+  font-size: 16px;
+  color: #64748b;
   line-height: 1.7;
   margin: 14px 0 0;
 }
@@ -403,32 +407,32 @@ a {
 }
 
 .timeline {
-  max-width: 900px;
+  max-width: 920px;
   margin-top: 60px;
 }
 
 .timeline-item {
   display: grid;
-  grid-template-columns: 145px 22px 1fr;
+  grid-template-columns: 155px 22px 1fr;
   gap: 20px;
-  min-height: 115px;
+  min-height: 120px;
 }
 
 .timeline-date {
   font:
-    11px 'DM Mono',
+    12.5px 'DM Mono',
     monospace;
   color: #7fb9ed;
   padding-top: 4px;
 }
 
 .timeline-marker {
-  width: 10px;
-  height: 10px;
+  width: 11px;
+  height: 11px;
   border-radius: 50%;
   background: #56a5f2;
   position: relative;
-  margin-top: 4px;
+  margin-top: 5px;
   box-shadow: 0 0 0 5px #56a5f222;
 }
 
@@ -438,8 +442,8 @@ a {
   width: 1px;
   background: #ffffff26;
   top: 18px;
-  bottom: -105px;
-  left: 4px;
+  bottom: -110px;
+  left: 5px;
 }
 
 .timeline-item:last-child .timeline-marker:after {
@@ -452,22 +456,22 @@ a {
 }
 
 .timeline-content {
-  padding-bottom: 34px;
+  padding-bottom: 36px;
 }
 
 .timeline-content h3 {
   font:
-    700 17px Manrope,
+    700 19px Manrope,
     sans-serif;
   margin: 0 0 8px;
 }
 
 .timeline-content p {
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.8;
-  color: #aebccc;
+  color: #b8c6d6;
   margin: 0;
-  max-width: 650px;
+  max-width: 660px;
 }
 
 .project-section {
@@ -475,7 +479,7 @@ a {
 }
 
 .project-section .section-intro {
-  color: #68788d;
+  color: #5b6b80;
 }
 
 /* Logo Kriyamandiri fleksibel mengikuti ukuran judul & layar */
@@ -487,9 +491,9 @@ a {
 }
 
 .project-logo {
-  height: clamp(36px, 4.4vw, 50px);
+  height: clamp(38px, 4.5vw, 52px);
   width: auto;
-  max-width: min(180px, 42vw);
+  max-width: min(190px, 44vw);
   border-radius: 10px;
   object-fit: contain;
   background: #fff;
@@ -515,39 +519,39 @@ a {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: 420px;
+  min-height: 440px;
 }
 
 .browser-bar {
-  height: 28px;
+  height: 30px;
   background: #fff;
   border-radius: 7px 7px 0 0;
   display: flex;
   align-items: center;
   gap: 5px;
-  padding: 0 10px;
+  padding: 0 12px;
 }
 
 .browser-bar > span {
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   background: #b5c5d6;
 }
 
 .browser-bar small {
   margin-left: 9px;
-  color: #8495a8;
+  color: #708296;
   font:
-    9px 'DM Mono',
+    11px 'DM Mono',
     monospace;
 }
 
 .mock-site {
   background: white;
   box-shadow: 0 15px 35px #355b7b20;
-  padding: 20px;
-  min-height: 265px;
+  padding: 22px;
+  min-height: 275px;
 }
 
 .mock-nav {
@@ -555,23 +559,23 @@ a {
   justify-content: space-between;
   align-items: center;
   font:
-    700 12px Manrope,
+    700 13px Manrope,
     sans-serif;
   color: #152c45;
 }
 
 .mock-nav small {
   font:
-    8px 'DM Mono',
+    10px 'DM Mono',
     monospace;
-  color: #8998a8;
+  color: #7c8c9e;
 }
 
 .mock-banner {
   margin-top: 18px;
   background: linear-gradient(110deg, #15304c, #2869a1);
-  height: 155px;
-  padding: 20px;
+  height: 165px;
+  padding: 22px;
   color: white;
   display: flex;
   flex-direction: column;
@@ -581,7 +585,7 @@ a {
 
 .mock-banner small {
   font:
-    8px 'DM Mono',
+    10px 'DM Mono',
     monospace;
   color: #a7d6ff;
   letter-spacing: 0.1em;
@@ -589,14 +593,14 @@ a {
 
 .mock-banner strong {
   font:
-    800 26px/1.05 Manrope,
+    800 27px/1.08 Manrope,
     sans-serif;
   margin: 9px 0;
 }
 
 .mock-banner em {
   font:
-    10px 'DM Sans',
+    12px 'DM Sans',
     sans-serif;
   color: #c4d9ec;
 }
@@ -608,7 +612,7 @@ a {
 }
 
 .mock-products div {
-  height: 35px;
+  height: 36px;
   flex: 1;
   border-radius: 4px;
   background: #eaf0f5;
@@ -616,10 +620,10 @@ a {
 
 .visual-caption {
   font:
-    9px 'DM Mono',
+    11px 'DM Mono',
     monospace;
-  color: #6d849a;
-  letter-spacing: 0.14em;
+  color: #5b7288;
+  letter-spacing: 0.12em;
   margin-top: 18px;
 }
 
@@ -629,18 +633,18 @@ a {
 
 .tag-row {
   display: flex;
-  gap: 7px;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
 .tag {
   font:
-    9px 'DM Mono',
+    11px 'DM Mono',
     monospace;
   letter-spacing: 0.06em;
   color: #3478b9;
   background: #edf6ff;
-  padding: 7px 9px;
+  padding: 7px 10px;
   border-radius: 4px;
 }
 
@@ -651,33 +655,34 @@ a {
 
 .project-info h3 {
   font:
-    800 27px/1.2 Manrope,
+    800 28px/1.22 Manrope,
     sans-serif;
   letter-spacing: -0.035em;
-  margin: 20px 0 13px;
+  margin: 20px 0 14px;
 }
 
 .project-info > p {
-  font-size: 13px;
-  color: #617186;
+  font-size: 15px;
+  color: #526174;
   line-height: 1.8;
 }
 
 .feature-list {
   list-style: none;
   padding: 0;
-  margin: 24px 0 27px;
+  margin: 24px 0 28px;
 }
 
 .feature-list li {
   display: flex;
   gap: 12px;
-  margin: 15px 0;
+  margin: 16px 0;
 }
 
 .feature-list li > span {
   color: #218c69;
   font-weight: 700;
+  font-size: 15px;
 }
 
 .feature-list li:last-child > span {
@@ -690,19 +695,21 @@ a {
 }
 
 .feature-list strong {
-  font-size: 12px;
+  font-size: 14.5px;
+  color: var(--ink);
 }
 
 .feature-list small {
-  font-size: 11px;
-  color: #7c8999;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #64748b;
   margin-top: 4px;
 }
 
 .project-note {
-  font-size: 11px;
-  color: #6d7d90;
-  margin-top: 17px;
+  font-size: 13.5px;
+  color: #5b6b80;
+  margin-top: 18px;
   line-height: 1.8;
 }
 
@@ -713,41 +720,41 @@ a {
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 13px;
+  gap: 16px;
 }
 
 .skill-card {
-  padding: 23px 20px;
+  padding: 25px 22px;
   border: 1px solid #e2e9f1;
-  border-radius: 9px;
-  min-height: 190px;
+  border-radius: 10px;
+  min-height: 205px;
 }
 
 .skill-number {
   font:
-    11px 'DM Mono',
+    12.5px 'DM Mono',
     monospace;
   color: #438bd0;
 }
 
 .skill-card h3 {
   font:
-    700 15px Manrope,
+    700 17px Manrope,
     sans-serif;
-  margin: 25px 0 9px;
+  margin: 22px 0 10px;
 }
 
 .skill-card p {
-  font-size: 12px;
+  font-size: 14.5px;
   line-height: 1.7;
-  color: #718096;
+  color: #5b6b80;
   margin: 0;
 }
 
 .skills-footnote {
-  font-size: 10px;
-  color: #8996a5;
-  margin-top: 20px;
+  font-size: 12.5px;
+  color: #718096;
+  margin-top: 22px;
 }
 
 .fellowship-section {
@@ -760,7 +767,7 @@ a {
   background: #101f32;
   color: #fff;
   border-radius: 13px;
-  padding: 50px 6%;
+  padding: 52px 6%;
   position: relative;
   overflow: hidden;
 }
@@ -781,31 +788,31 @@ a {
 
 .fellowship-box h2 {
   font:
-    800 clamp(30px, 4vw, 43px)/1.15 Manrope,
+    800 clamp(32px, 4vw, 44px)/1.15 Manrope,
     sans-serif;
   letter-spacing: -0.04em;
   margin: 0;
 }
 
 .fellowship-box > p:not(.eyebrow) {
-  max-width: 660px;
-  color: #b7c6d6;
-  font-size: 13px;
+  max-width: 680px;
+  color: #c2d0df;
+  font-size: 15.5px;
   line-height: 1.8;
-  margin: 20px 0 35px;
+  margin: 20px 0 36px;
 }
 
 .goal-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+  gap: 26px;
   position: relative;
   z-index: 1;
 }
 
 .goal-grid div {
   border-top: 1px solid #ffffff2c;
-  padding-top: 16px;
+  padding-top: 18px;
 }
 
 .goal-grid b,
@@ -816,22 +823,22 @@ a {
 
 .goal-grid b {
   font:
-    11px 'DM Mono',
+    12.5px 'DM Mono',
     monospace;
   color: #78baff;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .goal-grid strong {
   font:
-    700 13px Manrope,
+    700 16px Manrope,
     sans-serif;
-  margin-bottom: 7px;
+  margin-bottom: 8px;
 }
 
 .goal-grid small {
-  font-size: 11px;
-  color: #aab9c9;
+  font-size: 14px;
+  color: #b5c4d4;
   line-height: 1.7;
 }
 
@@ -841,7 +848,7 @@ a {
 }
 
 .documents-section .section-intro {
-  color: #68788d;
+  color: #5b6b80;
 }
 
 .documents-grid-portrait {
@@ -900,18 +907,18 @@ a {
   position: absolute;
   top: 10px;
   right: 10px;
-  background: rgba(16, 24, 39, 0.85);
+  background: rgba(16, 24, 39, 0.88);
   color: #e2eefb;
   font:
-    500 9px 'DM Mono',
+    500 10.5px 'DM Mono',
     monospace;
   letter-spacing: 0.08em;
-  padding: 4px 7px;
+  padding: 4px 8px;
   border-radius: 4px;
 }
 
 .doc-meta {
-  padding: 18px;
+  padding: 20px;
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -919,26 +926,26 @@ a {
 
 .doc-issuer {
   font:
-    500 9px 'DM Mono',
+    500 11px 'DM Mono',
     monospace;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   color: #3478b9;
   margin-bottom: 6px;
 }
 
 .doc-meta h3 {
   font:
-    700 14px/1.35 Manrope,
+    700 16px/1.35 Manrope,
     sans-serif;
   margin: 0 0 8px;
   color: var(--ink);
 }
 
 .doc-meta p {
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.65;
   color: var(--muted);
-  margin: 0 0 16px;
+  margin: 0 0 18px;
   flex: 1;
 }
 
@@ -951,10 +958,10 @@ a {
 .doc-btn {
   flex: 1;
   text-align: center;
-  padding: 9px 10px;
+  padding: 10px 12px;
   border-radius: 6px;
   font:
-    600 11px 'DM Sans',
+    600 12.5px 'DM Sans',
     sans-serif;
   cursor: pointer;
   transition: 0.18s;
@@ -993,22 +1000,22 @@ a {
 }
 
 .doc-meta-landscape {
-  padding: 28px 32px;
+  padding: 30px 34px;
   justify-content: center;
 }
 
 .doc-meta-landscape h3 {
-  font-size: 19px;
+  font-size: 20px;
 }
 
 .doc-meta-landscape p {
-  font-size: 13px;
+  font-size: 14.5px;
   max-width: 560px;
   flex: 0;
 }
 
 .doc-meta-landscape .doc-actions {
-  max-width: 340px;
+  max-width: 360px;
   margin-top: 8px;
 }
 
@@ -1052,7 +1059,7 @@ a {
 }
 
 .doc-modal-header {
-  padding: 14px 20px;
+  padding: 15px 20px;
   background: #101827;
   color: #fff;
   display: flex;
@@ -1063,7 +1070,7 @@ a {
 
 .doc-modal-header strong {
   font:
-    700 13px Manrope,
+    700 14.5px Manrope,
     sans-serif;
 }
 
@@ -1075,7 +1082,7 @@ a {
 
 .doc-modal-controls a {
   font:
-    500 11px 'DM Mono',
+    500 12.5px 'DM Mono',
     monospace;
   color: #8ec8ff;
 }
@@ -1084,11 +1091,11 @@ a {
   background: none;
   border: 1px solid #ffffff33;
   color: #fff;
-  width: 30px;
-  height: 30px;
+  width: 32px;
+  height: 32px;
   border-radius: 6px;
   cursor: pointer;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .doc-modal-body {
@@ -1109,19 +1116,19 @@ a {
 
 /* Tiered Demo Launchpad Modal */
 .demo-dialog {
-  width: min(500px, 100%);
+  width: min(520px, 100%);
 }
 
 .demo-body {
-  padding: 22px;
+  padding: 24px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 15px;
   overflow-y: auto;
 }
 
 .tier-box {
-  padding: 15px 16px;
+  padding: 16px 18px;
   border-radius: 9px;
   border: 1px solid var(--line);
 }
@@ -1135,19 +1142,19 @@ a {
   border-color: #ddd6fe;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 11px;
 }
 
 .tier-badge {
   display: inline-block;
   width: fit-content;
   font:
-    600 9px 'DM Mono',
+    600 10.5px 'DM Mono',
     monospace;
   letter-spacing: 0.08em;
   color: #2864a8;
   background: #e6f1fc;
-  padding: 4px 8px;
+  padding: 4px 9px;
   border-radius: 4px;
 }
 
@@ -1158,15 +1165,15 @@ a {
 
 .tier-box h4 {
   font:
-    700 14px Manrope,
+    700 16px Manrope,
     sans-serif;
-  margin: 6px 0 4px;
+  margin: 7px 0 5px;
   color: var(--ink);
 }
 
 .tier-box p {
-  font-size: 12px;
-  line-height: 1.6;
+  font-size: 13.5px;
+  line-height: 1.65;
   color: #526174;
   margin: 0;
 }
@@ -1176,7 +1183,7 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 10px 12px;
+  padding: 11px 14px;
   background: #fff;
   border: 1px solid #e5deff;
   border-radius: 7px;
@@ -1185,7 +1192,7 @@ a {
 .cred-label {
   display: block;
   font:
-    500 9px 'DM Mono',
+    500 10.5px 'DM Mono',
     monospace;
   letter-spacing: 0.1em;
   color: var(--muted);
@@ -1194,19 +1201,19 @@ a {
 
 .cred-row code {
   font:
-    600 13px 'DM Mono',
+    600 14.5px 'DM Mono',
     monospace;
   color: #101827;
 }
 
 .copy-btn {
-  padding: 6px 12px;
+  padding: 7px 14px;
   border-radius: 6px;
   border: 1px solid #ddd6fe;
   background: #f5f3ff;
   color: #6d28d9;
   font:
-    600 11px 'DM Sans',
+    600 12.5px 'DM Sans',
     sans-serif;
   cursor: pointer;
   transition: 0.15s;
@@ -1241,25 +1248,26 @@ a {
 }
 
 .contact-section > p:not(.eyebrow) {
-  color: #aebccc;
-  font-size: 13px;
+  color: #c2d0df;
+  font-size: 15.5px;
   line-height: 1.8;
-  max-width: 500px;
-  margin: 20px auto 27px;
+  max-width: 520px;
+  margin: 20px auto 30px;
 }
 
 .contact-links {
   display: flex;
   justify-content: center;
-  gap: 12px;
+  gap: 14px;
   flex-wrap: wrap;
 }
 
 .contact-links a {
-  padding: 11px 17px;
+  padding: 12px 20px;
   border: 1px solid #536a83;
   border-radius: 5px;
-  font-size: 12px;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .contact-links a:hover {
@@ -1268,26 +1276,75 @@ a {
 
 .replace-note {
   display: block;
-  color: #75889d;
-  font-size: 10px;
+  color: #8598ad;
+  font-size: 12px;
   margin-top: 30px;
 }
 
+/* Footer dengan Logo Kingkong Bootcamp Tech */
 .footer {
   background: #0b1320;
-  color: #8193a7;
-  padding: 20px max(8vw, 24px);
+  color: #94a6ba;
+  padding: 28px max(8vw, 24px);
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  gap: 15px;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-top: 1px solid #ffffff14;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-logo {
+  height: 38px;
+  width: auto;
+  max-width: 140px;
+  border-radius: 8px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+.footer-brand strong {
+  display: block;
+  font:
+    800 12.5px Manrope,
+    sans-serif;
+  letter-spacing: 0.1em;
+  color: #e2ecf7;
+  margin-bottom: 3px;
+}
+
+.footer-brand span {
+  display: block;
+  font:
+    400 12px 'DM Sans',
+    sans-serif;
+  color: #8ea1b5;
+}
+
+.footer-meta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
   flex-wrap: wrap;
   font:
-    9px 'DM Mono',
+    12px 'DM Mono',
     monospace;
 }
 
-.footer a {
-  color: #a9c9e9;
+.footer-meta a {
+  color: #8ec8ff;
+  font-weight: 500;
+}
+
+.footer-meta a:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 850px) {
@@ -1308,7 +1365,7 @@ a {
     grid-template-columns: 1fr;
   }
   .project-visual {
-    min-height: 350px;
+    min-height: 360px;
   }
   .skills-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1327,7 +1384,7 @@ a {
 
 @media (max-width: 620px) {
   .site-header {
-    height: 65px;
+    height: 68px;
   }
   .menu-toggle {
     display: block;
@@ -1335,7 +1392,7 @@ a {
   .nav {
     display: none;
     position: absolute;
-    top: 65px;
+    top: 68px;
     left: 0;
     right: 0;
     background: #101827;
@@ -1344,6 +1401,7 @@ a {
     align-items: stretch;
     gap: 18px;
     border-top: 1px solid #ffffff1c;
+    font-size: 15px;
   }
   .nav.open {
     display: flex;
@@ -1360,27 +1418,27 @@ a {
     padding-bottom: 75px;
   }
   .hero h1 {
-    font-size: 43px;
+    font-size: 42px;
   }
   .hero-lead {
-    font-size: 14px;
+    font-size: 15.5px;
   }
   .hero-meta {
     margin-top: 32px;
   }
   .timeline-item {
-    grid-template-columns: 92px 15px 1fr;
+    grid-template-columns: 98px 16px 1fr;
     gap: 12px;
     min-height: 135px;
   }
   .timeline-date {
-    font-size: 9px;
+    font-size: 11px;
   }
   .timeline-content h3 {
-    font-size: 14px;
+    font-size: 16.5px;
   }
   .timeline-content p {
-    font-size: 12px;
+    font-size: 14px;
   }
   .project-visual {
     padding: 22px 16px;
@@ -1390,34 +1448,32 @@ a {
     padding: 28px 22px;
   }
   .project-info h3 {
-    font-size: 23px;
+    font-size: 24px;
   }
   .skills-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 9px;
+    grid-template-columns: 1fr;
+    gap: 12px;
   }
   .skill-card {
-    padding: 17px 14px;
-    min-height: 180px;
-  }
-  .skill-card h3 {
-    font-size: 13px;
+    padding: 20px 18px;
+    min-height: auto;
   }
   .goal-grid {
     grid-template-columns: 1fr;
-    gap: 17px;
+    gap: 18px;
   }
   .fellowship-box {
-    padding: 35px 24px;
+    padding: 36px 24px;
   }
   .documents-grid-portrait {
     grid-template-columns: 1fr;
   }
   .doc-meta-landscape {
-    padding: 20px;
+    padding: 22px;
   }
   .footer {
     flex-direction: column;
+    align-items: flex-start;
   }
   .section-heading h2 {
     font-size: 34px;
