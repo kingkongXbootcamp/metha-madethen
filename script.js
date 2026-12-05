@@ -61,9 +61,9 @@ if (docModal) {
   });
 }
 
-// 2. Kriya Mandiri POS Demo Credentials Modal
+// 2. Kriyamandiri PRO (POS) Demo Credentials Modal
 const demoModal = document.getElementById('demoModal');
-const openDemoModalBtn = document.getElementById('openDemoModal');
+const openProDemoModalBtn = document.getElementById('openProDemoModal');
 const heroDemoCard = document.getElementById('heroDemoCard');
 
 function openDemoModal() {
@@ -78,11 +78,8 @@ function closeDemoModal() {
   demoModal.setAttribute('aria-hidden', 'true');
 }
 
-if (openDemoModalBtn) {
-  openDemoModalBtn.addEventListener('click', (e) => {
-    e.preventDefault();
-    openDemoModal();
-  });
+if (openProDemoModalBtn) {
+  openProDemoModalBtn.addEventListener('click', openDemoModal);
 }
 
 if (heroDemoCard) {

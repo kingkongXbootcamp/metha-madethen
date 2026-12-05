@@ -157,17 +157,21 @@ a {
   max-width: 610px;
 }
 
-.hero-actions {
+.hero-actions,
+.project-actions {
   display: flex;
   gap: 12px;
-  margin-top: 32px;
   flex-wrap: wrap;
+}
+
+.hero-actions {
+  margin-top: 32px;
 }
 
 .button {
   display: inline-flex;
   align-items: center;
-  gap: 17px;
+  gap: 14px;
   padding: 14px 18px;
   border-radius: 6px;
   border: 0;
@@ -186,6 +190,17 @@ a {
 
 .button-primary:hover {
   background: #57a0ee;
+  transform: translateY(-2px);
+}
+
+.button-pro {
+  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.32);
+}
+
+.button-pro:hover {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
   transform: translateY(-2px);
 }
 
@@ -231,7 +246,7 @@ a {
 
 .hero-card:hover {
   transform: translateY(-3px);
-  border-color: #7bbcff77;
+  border-color: #a78bfa88;
 }
 
 .card-top,
@@ -288,7 +303,7 @@ a {
 
 .card-bottom strong {
   font: 700 13px Manrope;
-  color: #8dc6ff;
+  color: #c4b5fd;
   letter-spacing: 0.04em;
 }
 
@@ -478,7 +493,7 @@ a {
   color: #68788d;
 }
 
-/* Logo Kriya Mandiri fleksibel mengikuti ukuran judul & layar */
+/* Logo Kriyamandiri fleksibel mengikuti ukuran judul & layar */
 .project-title-lockup {
   display: flex;
   align-items: center;
@@ -1152,9 +1167,9 @@ a {
 .copy-btn {
   padding: 7px 12px;
   border-radius: 6px;
-  border: 1px solid #cfe0f2;
+  border: 1px solid #ddd6fe;
   background: #fff;
-  color: #2864a8;
+  color: #6d28d9;
   font:
     600 11px 'DM Sans',
     sans-serif;
@@ -1163,7 +1178,7 @@ a {
 }
 
 .copy-btn:hover {
-  background: #e7f1fc;
+  background: #f3e8ff;
 }
 
 .copy-btn.copied {
