@@ -203,6 +203,41 @@ a {
   background: #ffffff12;
 }
 
+/* Instagram Icon Styling */
+.ig-svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.project-cta-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.button-ig-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 6px;
+  border: 1px solid #cbd7e6;
+  background: #f8fbff;
+  color: #1e293b;
+  transition: 0.2s;
+}
+
+.button-ig-icon:hover {
+  background: #fdf2f8;
+  border-color: #db2777;
+  color: #db2777;
+  transform: translateY(-2px);
+}
+
 .hero-meta {
   display: flex;
   gap: 12px;
@@ -1385,15 +1420,24 @@ a {
 }
 
 .contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   padding: 12px 20px;
   border: 1px solid #536a83;
   border-radius: 5px;
   font-size: 14px;
   font-weight: 600;
+  transition: 0.2s;
 }
 
 .contact-links a:hover {
   background: #ffffff12;
+}
+
+.contact-links a.contact-ig-link:hover {
+  border-color: #f472b6;
+  color: #fbcfe8;
 }
 
 .replace-note {
@@ -1403,15 +1447,15 @@ a {
   margin-top: 30px;
 }
 
-/* Footer dengan Logo Kingkong Bootcamp Tech */
+/* Footer dengan Logo Kingkong Bootcamp Tech & Font <= Nav (13.5px) */
 .footer {
   background: #0b1320;
-  color: #94a6ba;
-  padding: 28px max(8vw, 24px);
+  color: #a3b4c7;
+  padding: 32px max(8vw, 24px);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 24px;
   flex-wrap: wrap;
   border-top: 1px solid #ffffff14;
 }
@@ -1419,14 +1463,14 @@ a {
 .footer-brand {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
 }
 
 .footer-logo {
-  height: 38px;
+  height: 46px;
   width: auto;
-  max-width: 140px;
-  border-radius: 8px;
+  max-width: 165px;
+  border-radius: 9px;
   object-fit: contain;
   display: block;
   flex-shrink: 0;
@@ -1435,37 +1479,55 @@ a {
 .footer-brand-text strong {
   display: block;
   font:
-    800 12.5px Manrope,
+    800 13.5px Manrope,
     sans-serif;
   letter-spacing: 0.1em;
-  color: #e2ecf7;
-  margin-bottom: 3px;
+  color: #e8f0fa;
+  margin-bottom: 4px;
 }
 
 .footer-brand-text span {
   display: block;
   font:
-    400 12.5px 'DM Sans',
+    400 13.5px/1.5 'DM Sans',
     sans-serif;
-  color: #8ea1b5;
+  color: #9cb0c4;
 }
 
 .footer-meta {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 18px;
   flex-wrap: wrap;
   font:
-    12px 'DM Mono',
+    13px 'DM Mono',
     monospace;
 }
 
-.footer-meta a {
+.footer-ig-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 7px;
+  border: 1px solid #334863;
+  color: #cbd5e1;
+  transition: 0.2s;
+}
+
+.footer-ig-btn:hover {
+  border-color: #f472b6;
+  color: #f472b6;
+  background: #ffffff0a;
+}
+
+.footer-meta a:not(.footer-ig-btn) {
   color: #8ec8ff;
   font-weight: 500;
 }
 
-.footer-meta a:hover {
+.footer-meta a:not(.footer-ig-btn):hover {
   text-decoration: underline;
 }
 
@@ -1596,6 +1658,9 @@ a {
   .footer {
     flex-direction: column;
     align-items: flex-start;
+  }
+  .footer-logo {
+    height: 40px;
   }
   .section-heading h2 {
     font-size: 34px;
