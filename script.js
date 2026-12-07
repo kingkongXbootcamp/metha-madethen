@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 2. Document Preview Modal
+  // 2. Document Preview Modal (supports PDF, JPEG, A3 Spread, and NIB English Translation)
   const docModal = document.getElementById('docModal');
   const docModalDialog = document.getElementById('docModalDialog');
   const docModalTitle = document.getElementById('docModalTitle');
@@ -71,18 +71,53 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.addEventListener('click', () => {
         const title = btn.dataset.title || 'Document Preview';
         const src = btn.dataset.src;
+        const src2 = btn.dataset.src2;
+        const docType = btn.dataset.type || '';
         const isLandscape = btn.dataset.orientation === 'landscape';
 
         docModalTitle.textContent = title;
         docModalDownload.href = src;
         docModalDialog.classList.toggle('is-landscape', isLandscape);
 
-        if (/\.(png|jpe?g|webp)$/i.test(src)) {
+        if (docType === 'nib-translated') {
+          docModalBody.innerHTML = `
+            <div class="nib-modal-stack">
+              <div class="translation-card">
+                <span class="translation-badge">ENGLISH TRANSLATION SUMMARY · OFFICIAL INDONESIAN GOVERNMENT RECORD</span>
+                <h4>Risk-Based Business Licensing — Business Identification Number (NIB: 0307250033821)</h4>
+                <div class="translation-grid">
+                  <div><strong>Business Owner</strong>Metha E Madethen</div>
+                  <div><strong>Enterprise Scale</strong>Micro Enterprise (Usaha Mikro)</div>
+                  <div><strong>Business Sector (KBLI 56103)</strong>Food Stall / Culinary Micro-Business (Kedai Makanan)</div>
+                  <div><strong>Active Operating Since</strong>May 2024 (Usaha Mikro berjalan sejak Mei 2024)</div>
+                  <div><strong>Issuing Authority</strong>Ministry of Investment / BKPM, Republic of Indonesia</div>
+                  <div><strong>Document Status</strong>Electronically Signed &amp; Verified (BSrE-BSSN)</div>
+                </div>
+                <p class="translation-note">
+                  Summary: Certifies that Metha E Madethen is an officially registered solo micro-enterprise operator in Indonesia's culinary sector, actively operating since May 2024.
+                </p>
+              </div>
+              <div class="nib-page-frame">
+                <div class="nib-page-label">PAGE 1 OF 2 · ORIGINAL INDONESIAN NIB CERTIFICATE</div>
+                <img src="${src}" alt="NIB Page 1" />
+              </div>
+              ${
+                src2
+                  ? `<div class="nib-page-frame">
+                      <div class="nib-page-label">PAGE 2 OF 2 · BUSINESS SECTOR APPENDIX (ACTIVE SINCE MAY 2024)</div>
+                      <img src="${src2}" alt="NIB Page 2" />
+                    </div>`
+                  : ''
+              }
+            </div>
+          `;
+        } else if (/\.(png|jpe?g|webp)$/i.test(src)) {
           docModalBody.innerHTML = `<img src="${src}" alt="${title}" />`;
         } else {
           docModalBody.innerHTML = `<iframe src="${src}" title="${title}"></iframe>`;
         }
 
+        docModalBody.scrollTop = 0;
         docModal.classList.add('open');
         docModal.setAttribute('aria-hidden', 'false');
       });
